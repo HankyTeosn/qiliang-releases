@@ -2,8 +2,8 @@
   "schema": 1,
   "product": "qiliang",
   "channel": "studio",
-  "version": "2.2.7",
-  "build": 2,
-  "tag": "studio-b2",
-  "notes": "优化卡密激活流程，按套餐展示成功动画。原有卡密继续有效。"
+  "version": "2.2.8",
+  "build": 3,
+  "tag": "studio-b3",
+  "notes": "首次在本机激活卡密时，按套餐展示成功动画。可在「设备授权」查看动态会员卡、到期时间和席位。重新打开或自动续签时不会重播动画。"
 }
