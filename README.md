@@ -5,7 +5,7 @@
 | 产品 | 版本说明 | 最新下载 | 解压后运行 |
 | --- | --- | --- | --- |
 | 团队版 | [6.66 · 构建 4](https://github.com/HankyTeosn/qiliang-releases/releases/tag/team-b4) | [下载 ZIP](https://github.com/HankyTeosn/qiliang-releases/releases/download/team-b4/Qiliang-Team-6.66-b4-Windows-x64.zip) | `起量大师.exe` |
-| 自主版（先行测试） | [2.2.9 · 构建 4](https://github.com/HankyTeosn/qiliang-releases/releases/tag/studio-b4) | [下载 ZIP](https://github.com/HankyTeosn/qiliang-releases/releases/download/studio-b4/Qiliang-Studio-2.2.9-b4-Windows-x64.zip) | `起量大师自主版.exe` |
+| 自主版（先行测试） | [2.2.10 · 构建 5](https://github.com/HankyTeosn/qiliang-releases/releases/tag/studio-b5) | [下载 ZIP](https://github.com/HankyTeosn/qiliang-releases/releases/download/studio-b5/Qiliang-Studio-2.2.10-b5-Windows-x64.zip) | `起量大师自主版.exe` |
 
 ## 安装和更新
 
@@ -18,15 +18,21 @@
 
 首次在本机激活卡密时会播放套餐动画。团队版可在「关于」查看会员卡，自主版可在「设备授权」查看。原有卡密继续有效。
 
+## 许可范围
+
+自 2.2.10（构建 5）起，随附[商业使用许可](LICENSE-Qiliang.txt)的自主版按该文件列明的范围授权。许可仅适用于自主版自有部分。团队版 6.66、历史版本和第三方组件沿用各自声明与许可。
+
+自主版程序目录中的 `LICENSE-Qiliang.txt` 为商业使用许可。Electron、Chromium 和其他组件声明分别见 `LICENSE`、`LICENSES.chromium.html` 和 `THIRD-PARTY.txt`。
+
 ## 文件校验
 
 在 PowerShell 中用 `Get-FileHash -Algorithm SHA256 文件名` 计算校验值，与下方记录核对。
 
 ```text
 2366bfad3db9f5cf67cc8d1b72204ccc5ac42f541e2e6c0c5f526bed89b84570  Qiliang-Team-6.66-b4-Windows-x64.zip
-ac3451b298c3495da99bb9681f537d0094d02d46b4b2b1addc5d0c5c2bf53a52  Qiliang-Studio-2.2.9-b4-Windows-x64.zip
+ef78c64ddb7af38f26f7ed53e37daa518adaa94da2cc49bca146476f2ff9975b  Qiliang-Studio-2.2.10-b5-Windows-x64.zip
 ```
 
 请仅操作你有权管理的账户和资产。反馈问题时请隐去卡密和个人信息。
 
-历史版本仅保留更新说明。GitHub 自动生成的 Source code 压缩包只含公开渠道文件，请下载表中的 Windows 程序包。
+历史版本仅保留更新说明。GitHub 自动生成的 Source code 压缩包只含公开说明、许可文件和版本清单，请下载表中的 Windows 程序包。
