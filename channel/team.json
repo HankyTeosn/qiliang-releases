@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "product": "qiliang",
+  "channel": "team",
+  "version": "6.66",
+  "build": 1,
+  "tag": "team-b1",
+  "notes": "在关于页手动检查团队版更新。保留 6.66 的原有操作和卡密激活方式。"
+}
