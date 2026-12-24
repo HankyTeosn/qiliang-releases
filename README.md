@@ -4,7 +4,7 @@
 
 | 产品 | 版本说明 | 最新下载 | 解压后运行 |
 | --- | --- | --- | --- |
-| 团队版 | [6.66 · 构建 4](https://github.com/HankyTeosn/qiliang-releases/releases/tag/team-b4) | [下载 ZIP](https://github.com/HankyTeosn/qiliang-releases/releases/download/team-b4/Qiliang-Team-6.66-b4-Windows-x64.zip) | `起量大师.exe` |
+| 团队版 | [6.66 · 构建 5](https://github.com/HankyTeosn/qiliang-releases/releases/tag/team-b5) | [下载 ZIP](https://github.com/HankyTeosn/qiliang-releases/releases/download/team-b5/Qiliang-Team-6.66-b5-Windows-x64.zip) | `起量大师.exe` |
 | 自主版（先行测试） | [2.2.10 · 构建 5](https://github.com/HankyTeosn/qiliang-releases/releases/tag/studio-b5) | [下载 ZIP](https://github.com/HankyTeosn/qiliang-releases/releases/download/studio-b5/Qiliang-Studio-2.2.10-b5-Windows-x64.zip) | `起量大师自主版.exe` |
 
 ## 安装和更新
@@ -20,7 +20,11 @@
 
 ## 许可范围
 
-自 2.2.10（构建 5）起，随附[商业使用许可](LICENSE-Qiliang.txt)的自主版按该文件列明的范围授权。许可仅适用于自主版自有部分。团队版 6.66、历史版本和第三方组件沿用各自声明与许可。
+团队版 6.66 自构建 5 起随附[商业使用许可](LICENSE-Team.txt)，仅适用于文件列明的自有部分。此前按 MIT 或其他条款取得的权利继续有效。请一并保留[历史 MIT 全文及版权声明](LICENSE-HISTORICAL.txt)和第三方许可。
+
+团队版程序目录中的 `LICENSE` 为商业使用许可，`LICENSE-HISTORICAL.txt` 为历史 MIT 声明。Electron 与 Chromium 声明分别见 `LICENSE.electron.txt` 和 `LICENSES.chromium.html`。
+
+自 2.2.10（构建 5）起，随附[商业使用许可](LICENSE-Qiliang.txt)的自主版按该文件列明的范围授权。许可仅适用于自主版自有部分。历史版本和第三方组件沿用各自声明与许可。
 
 自主版程序目录中的 `LICENSE-Qiliang.txt` 为商业使用许可。Electron、Chromium 和其他组件声明分别见 `LICENSE`、`LICENSES.chromium.html` 和 `THIRD-PARTY.txt`。
 
@@ -29,7 +33,7 @@
 在 PowerShell 中用 `Get-FileHash -Algorithm SHA256 文件名` 计算校验值，与下方记录核对。
 
 ```text
-2366bfad3db9f5cf67cc8d1b72204ccc5ac42f541e2e6c0c5f526bed89b84570  Qiliang-Team-6.66-b4-Windows-x64.zip
+12975598b724da681a056ed392cc87c50fcb821f8cf2aac8254afa915f64539d  Qiliang-Team-6.66-b5-Windows-x64.zip
 ef78c64ddb7af38f26f7ed53e37daa518adaa94da2cc49bca146476f2ff9975b  Qiliang-Studio-2.2.10-b5-Windows-x64.zip
 ```
 
