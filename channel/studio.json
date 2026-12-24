@@ -2,8 +2,8 @@
   "schema": 1,
   "product": "qiliang",
   "channel": "studio",
-  "version": "2.2.6",
-  "build": 1,
-  "tag": "studio-b1",
-  "notes": "在关于页手动检查自主版更新。新版可前往本版发布页下载，保留卡密激活。"
+  "version": "2.2.7",
+  "build": 2,
+  "tag": "studio-b2",
+  "notes": "优化卡密激活流程，按套餐展示成功动画。原有卡密继续有效。"
 }

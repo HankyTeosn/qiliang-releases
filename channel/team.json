@@ -3,7 +3,7 @@
   "product": "qiliang",
   "channel": "team",
   "version": "6.66",
-  "build": 1,
-  "tag": "team-b1",
-  "notes": "在关于页手动检查团队版更新。保留 6.66 的原有操作和卡密激活方式。"
+  "build": 2,
+  "tag": "team-b2",
+  "notes": "更新卡密激活界面，个人版和团队版各有激活成功动画。保留 6.66 原有操作。"
 }
