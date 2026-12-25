@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "repository": "HankyTeosn/qiliang-releases",
+  "product": "qiliang",
+  "channel": "team",
+  "version": "6.66",
+  "build": 6,
+  "tag": "team-b6",
+  "asset": "Qiliang-Team-6.66-b6-Windows-x64.zip",
+  "size": 142927107,
+  "sha256": "bd2ef45c44747612329eeb0856de8869e8fc381c1c13b5114258182ebeca8093",
+  "key": "MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAj0Lcim6yZdWXNduAhdbwJHDhuYegfR9Vtj7xz9WuKVwyG/rjpaEzXGhEAnd0hXYf8HEqXuAWp8GQ6Otrk8Y8g7jP49wNjc7c1XlRjoFMSBxfRKUPi0Sdld+yig6TZewbIlRZ5nGFbO2POErKPqIGXIk+h3v2itOop6lHIMCCVyWGpzzaHiJX46PGqcmUOxgfnPAarLrHh7pcYHEeF5jZ846iJk5N/eTmGjN/ylzLk6ILyyMfycaid0njgfA3Pm9I0EbaASGuwLawDu8vLFkXl1cfrsm8ok+5PuaA9WTkpYy/TbEMn511YrLZSyPWH8KfacWU2xRcoJoMJAOujgf/ytmbxFSLs+104lJZUHrx4m0nqEbQKQ9cwi/0QrPzcQeZNt3FBc7cFySl68VBh9i6iuPHUw7gPHaf+zulFMGVMTzTNtXPmsrY9J6xTdNJdWafQsJYTM9666h/Wc1o5kVGMoZKb1vHjquKV1QMwzO2/udaHGue7arZAaBg8ADtL9xBAgMBAAE=",
+  "signature": "H8RMi78nFhgIxdfhFZ7UE9DIkhix986E1WFBwt6t+476x7iE14+Uo0Y5vXXR9xqne/BV89Pj7YgufAHLhnonnNSpdYmiad5qZfO+INKDazPf/yyz/r1aYXf4A47wwG6ZcnBiTKJarBCNYi1rb7FcWTeHnwZiwwZMJgjHphR5H3+W3/hdHI76ARnmRIDhnrgCaFCG0T8NQgCavzCMtbZSAJiMLjsWw5qoT9OManz6sFA9r2R2kGKp4QvKe4DI+lidBWDGKBiMY4Pr25LLf1U8TnSxXRnPJZi+QvmZmMyUUHbLOyVyNTazGlfFuM1ftkq51H3IMmbqhd3Tzc/PcqhW00Q/wUSv//aP0KbWt0EK7FvHfpNidgw3EPuSjsUVDz2V8xi1x9nJD0dec/1A1aXt4TotLp1yRoEJsXKTKc0ndHNmhinxKi0bqVIN2l6HxN/7QyWZ2RdMPWOMbWz8DeqDVHsQfPwD5AYMpf+ax0NFCKbAwdProLdLsw5rJmcEZgDq"
+}

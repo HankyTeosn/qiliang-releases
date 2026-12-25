@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "repository": "HankyTeosn/qiliang-releases",
+  "product": "qiliang",
+  "channel": "studio",
+  "version": "2.2.11",
+  "build": 6,
+  "tag": "studio-b6",
+  "asset": "Qiliang-Studio-2.2.11-b6-Windows-x64.zip",
+  "size": 163134348,
+  "sha256": "f107085b4da6743bd9f3bb62ffd1fe268caec4180d6e906e81a2d26e4a650a40",
+  "key": "MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAj0Lcim6yZdWXNduAhdbwJHDhuYegfR9Vtj7xz9WuKVwyG/rjpaEzXGhEAnd0hXYf8HEqXuAWp8GQ6Otrk8Y8g7jP49wNjc7c1XlRjoFMSBxfRKUPi0Sdld+yig6TZewbIlRZ5nGFbO2POErKPqIGXIk+h3v2itOop6lHIMCCVyWGpzzaHiJX46PGqcmUOxgfnPAarLrHh7pcYHEeF5jZ846iJk5N/eTmGjN/ylzLk6ILyyMfycaid0njgfA3Pm9I0EbaASGuwLawDu8vLFkXl1cfrsm8ok+5PuaA9WTkpYy/TbEMn511YrLZSyPWH8KfacWU2xRcoJoMJAOujgf/ytmbxFSLs+104lJZUHrx4m0nqEbQKQ9cwi/0QrPzcQeZNt3FBc7cFySl68VBh9i6iuPHUw7gPHaf+zulFMGVMTzTNtXPmsrY9J6xTdNJdWafQsJYTM9666h/Wc1o5kVGMoZKb1vHjquKV1QMwzO2/udaHGue7arZAaBg8ADtL9xBAgMBAAE=",
+  "signature": "NBKCaUlXFcttkP+7L2c3B2TylATNe+H01jaNeClS1ZPpDL0k7p/qKHkJ5WtYIdzJvTiCFOgCHKpl+Uzvdj5xpq1SkDP4ut3/ewEHQWwoifEC2R2+e6mFK4PAx3U8ZRqEdYAFdRh+OhgiiuzI1Q0ThJINrzj2qcA0zTRiP0I5X7Lx8qr9ren6xvslNdQkeRYkV8MR/nnrJ20B2CMr7yNnOS9u9xjDAAwtRazayUThoY7KyosUKdvraL6OV1qzXHowHg5knJjYdALeix0gK5h3qjhJR1J+SrvIutOXTcvXD3BtcVVxEWPlxIZkCu5UgSXWUr+U5awj+Rn9sDdg3GjOO6rt7GxR/OO21hfJi/+fyFBHDBNUoGYSbZ4XmUiHtCwdHWCV4cLSuEcTxQ+DaFoaXgrz1z15JWz9iFmSlc7B0WecO3cbI3VGnqlGcvrxYqgkLkv+o3FUfAjQY5V7//2UkWPMOX4Lk0odemxT0lFG0sCjPg0x7YEB1bURi7ENsYma"
+}

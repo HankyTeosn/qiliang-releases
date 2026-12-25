@@ -4,15 +4,17 @@
 
 | 产品 | 版本说明 | 最新下载 | 解压后运行 |
 | --- | --- | --- | --- |
-| 团队版 | [6.66 · 构建 5](https://github.com/HankyTeosn/qiliang-releases/releases/tag/team-b5) | [下载 ZIP](https://github.com/HankyTeosn/qiliang-releases/releases/download/team-b5/Qiliang-Team-6.66-b5-Windows-x64.zip) | `起量大师.exe` |
-| 自主版（先行测试） | [2.2.10 · 构建 5](https://github.com/HankyTeosn/qiliang-releases/releases/tag/studio-b5) | [下载 ZIP](https://github.com/HankyTeosn/qiliang-releases/releases/download/studio-b5/Qiliang-Studio-2.2.10-b5-Windows-x64.zip) | `起量大师自主版.exe` |
+| 团队版 | [6.66 · 构建 6](https://github.com/HankyTeosn/qiliang-releases/releases/tag/team-b6) | [下载 ZIP](https://github.com/HankyTeosn/qiliang-releases/releases/download/team-b6/Qiliang-Team-6.66-b6-Windows-x64.zip) | `起量大师.exe` |
+| 自主版（先行测试） | [2.2.11 · 构建 6](https://github.com/HankyTeosn/qiliang-releases/releases/tag/studio-b6) | [下载 ZIP](https://github.com/HankyTeosn/qiliang-releases/releases/download/studio-b6/Qiliang-Studio-2.2.11-b6-Windows-x64.zip) | `起量大师自主版.exe` |
 
 ## 安装和更新
 
-1. 点击上表下载 ZIP，完整解压到一个新文件夹。
-2. 退出旧程序，保留原有配置和业务数据。打开表中对应的程序。
-3. 构建 4 起，进入工作区时若距上次检查已满 6 小时，软件会自动检查更新。运行期间每 6 小时检查一次，两个版本各自读取公开版本清单。
-4. 新版本只在右下角提醒一次。点击「打开下载页」后可自行下载，软件不会自动安装。关闭提示后，仍可在「关于」中选择「检查更新」。
+构建 5 及更早版本需要先手动升级一次。请先保存工作，等任务和上传结束后关闭旧版和分身，再将 ZIP 完整解压到新文件夹。请保留原配置和业务数据。
+
+1. 在上表下载正在使用的版本，解压后运行对应程序。
+2. 构建 6 起，进入工作区后每 6 小时检查一次更新。发现新版本时显示本次更新简述。也可在「关于」中手动检查。
+3. 升到后续版本时，点击「一键更新并重启」即可下载、校验并安装。请先保存工作并关闭分身。更新保留本机资料和登录状态。
+4. 产品公告可以关闭，已读内容不再重复提醒。
 
 ## 会员卡
 
@@ -33,8 +35,8 @@
 在 PowerShell 中用 `Get-FileHash -Algorithm SHA256 文件名` 计算校验值，与下方记录核对。
 
 ```text
-12975598b724da681a056ed392cc87c50fcb821f8cf2aac8254afa915f64539d  Qiliang-Team-6.66-b5-Windows-x64.zip
-ef78c64ddb7af38f26f7ed53e37daa518adaa94da2cc49bca146476f2ff9975b  Qiliang-Studio-2.2.10-b5-Windows-x64.zip
+bd2ef45c44747612329eeb0856de8869e8fc381c1c13b5114258182ebeca8093  Qiliang-Team-6.66-b6-Windows-x64.zip
+f107085b4da6743bd9f3bb62ffd1fe268caec4180d6e906e81a2d26e4a650a40  Qiliang-Studio-2.2.11-b6-Windows-x64.zip
 ```
 
 请仅操作你有权管理的账户和资产。反馈问题时请隐去卡密和个人信息。
