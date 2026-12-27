@@ -4,7 +4,7 @@
 
 | 产品 | 版本说明 | 最新下载 | 解压后运行 |
 | --- | --- | --- | --- |
-| 团队版 | [6.66 · 构建 7](https://github.com/HankyTeosn/qiliang-releases/releases/tag/team-b7) | [下载 ZIP](https://github.com/HankyTeosn/qiliang-releases/releases/download/team-b7/Qiliang-Team-6.66-b7-Windows-x64.zip) | `起量大师.exe` |
+| 团队版 | [6.66 · 构建 8](https://github.com/HankyTeosn/qiliang-releases/releases/tag/team-b8) | [下载 ZIP](https://github.com/HankyTeosn/qiliang-releases/releases/download/team-b8/Qiliang-Team-6.66-b8-Windows-x64.zip) | `起量大师.exe` |
 | 自主版（先行测试） | [2.2.12 · 构建 7](https://github.com/HankyTeosn/qiliang-releases/releases/tag/studio-b7) | [下载 ZIP](https://github.com/HankyTeosn/qiliang-releases/releases/download/studio-b7/Qiliang-Studio-2.2.12-b7-Windows-x64.zip) | `起量大师自主版.exe` |
 
 ## 安装和更新
@@ -35,7 +35,7 @@
 在 PowerShell 中用 `Get-FileHash -Algorithm SHA256 文件名` 计算校验值，与下方记录核对。
 
 ```text
-df9c55596219e21510b5aeae118f0ebf05142d1de8e2199bb9164ff72f439995  Qiliang-Team-6.66-b7-Windows-x64.zip
+2198b543fa0f59ae650ef24ca40249ddeffe994f592d1d2198e6d73df05e241a  Qiliang-Team-6.66-b8-Windows-x64.zip
 e024a43b6d80764b3a1de3cf385053b58487c7579af0ea9b81d4de8a065926ca  Qiliang-Studio-2.2.12-b7-Windows-x64.zip
 ```
 
