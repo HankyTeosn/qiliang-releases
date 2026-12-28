@@ -3,12 +3,12 @@
   "repository": "HankyTeosn/qiliang-releases",
   "product": "qiliang",
   "channel": "studio",
-  "version": "2.2.12",
-  "build": 7,
-  "tag": "studio-b7",
-  "asset": "Qiliang-Studio-2.2.12-b7-Windows-x64.zip",
-  "size": 163276508,
-  "sha256": "e024a43b6d80764b3a1de3cf385053b58487c7579af0ea9b81d4de8a065926ca",
+  "version": "2.2.13",
+  "build": 8,
+  "tag": "studio-b8",
+  "asset": "Qiliang-Studio-2.2.13-b8-Windows-x64.zip",
+  "size": 163278022,
+  "sha256": "195528e87cbc0ca2a291d4ece43afe684edd25859f6be78588e77a5473481c9e",
   "key": "MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAj0Lcim6yZdWXNduAhdbwJHDhuYegfR9Vtj7xz9WuKVwyG/rjpaEzXGhEAnd0hXYf8HEqXuAWp8GQ6Otrk8Y8g7jP49wNjc7c1XlRjoFMSBxfRKUPi0Sdld+yig6TZewbIlRZ5nGFbO2POErKPqIGXIk+h3v2itOop6lHIMCCVyWGpzzaHiJX46PGqcmUOxgfnPAarLrHh7pcYHEeF5jZ846iJk5N/eTmGjN/ylzLk6ILyyMfycaid0njgfA3Pm9I0EbaASGuwLawDu8vLFkXl1cfrsm8ok+5PuaA9WTkpYy/TbEMn511YrLZSyPWH8KfacWU2xRcoJoMJAOujgf/ytmbxFSLs+104lJZUHrx4m0nqEbQKQ9cwi/0QrPzcQeZNt3FBc7cFySl68VBh9i6iuPHUw7gPHaf+zulFMGVMTzTNtXPmsrY9J6xTdNJdWafQsJYTM9666h/Wc1o5kVGMoZKb1vHjquKV1QMwzO2/udaHGue7arZAaBg8ADtL9xBAgMBAAE=",
-  "signature": "AQQm1UGtv+BFoClFj0sjijxP/dc6yK8BviVL3iVQ7YjCUrpmGlVSyWiUTmC0Ko5sL+UaoF/q6qumqZD7NoDSJR8ogZC4ARTR41syAfWJBVoMfi5Pisn/yfnibnpv4/gtOtMGvU1KD7IIaWMpXddEqOdAHmquvJ9JkyD48c/0TM8aPVguMMPEzTG+SRi55/tHp8V9i9SwkFjvOS60jXCqpIjOqexkLwEb6SR3vkKEhKBJPLgVUqy/YgrLSZy3PwM/PXGYn7wn1hI9bChMonmQp/sg/rAA4OGVN7GvJm3dzYM2gj8fwSMtCiSfGQ5KwV8T+9qzn8OeeAjUAzBXhjq93xS06NTsOsXcQwtUwwQVTfz4XdcFwTL17Hyt3CNTJqs+QMIa2ZD9KJVO/a/B1550utTW9FD1rSw2U2gahC4TVF0dObcwgo/Gsc4P8J+4Sd6cQ6s72xk7iFwcB7BZUJRzEeWaR/ca04jA8dIRfO2x2gJ9Xkl/BuUC4VqeRh7Kqi6r"
+  "signature": "PPCyRn5qN1x+krEEL5xpMO+e4lOw9VZmxcS5dl3SkEGIRvQP5wSUcCNyiSGbvq7/UvfQgTEWCsp79CQ05fw1rbBuzLHmsDY2rrZQoptkX2zgQsc+o6CLOdFG3dQJf8TVA29odf2pOhe//ygLqGHgGQHWqYH28hnddmQiZlAste4g5e353uO24R8JssklEwL9jUO70jya6PQvl4hvL/tEQmgeJjUJ4CcOqYhDuXlkObnGWIKVnKaPTD5smeCHF4yKweYCM2DD5rnR9uOirgAZCojzaOdXNabi4/nQQ6MG8Md5sonFLD7ZYMnen7N995sgrbTDHRJWIzQdlvC5R8CICcODUc+6bC8zhjKiRKammiTcjArB3tf+Dme5tNhJPJTEsvhWSiBAbpbzwsgme2rKskcpo9rNSbdI0mYwt39r/tyaiNw1C/n/JMMFxNThFildtPKCLLmcdgVZhKU5O/J8qgJpWR9kouCkqqgsQYbpWKw79fkipixfTlqeJWkWIBhb"
 }

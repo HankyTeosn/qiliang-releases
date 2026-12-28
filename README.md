@@ -5,7 +5,7 @@
 | 产品 | 版本说明 | 最新下载 | 解压后运行 |
 | --- | --- | --- | --- |
 | 团队版 | [6.66 · 构建 8](https://github.com/HankyTeosn/qiliang-releases/releases/tag/team-b8) | [下载 ZIP](https://github.com/HankyTeosn/qiliang-releases/releases/download/team-b8/Qiliang-Team-6.66-b8-Windows-x64.zip) | `起量大师.exe` |
-| 自主版（先行测试） | [2.2.12 · 构建 7](https://github.com/HankyTeosn/qiliang-releases/releases/tag/studio-b7) | [下载 ZIP](https://github.com/HankyTeosn/qiliang-releases/releases/download/studio-b7/Qiliang-Studio-2.2.12-b7-Windows-x64.zip) | `起量大师自主版.exe` |
+| 自主版（先行测试） | [2.2.13 · 构建 8](https://github.com/HankyTeosn/qiliang-releases/releases/tag/studio-b8) | [下载 ZIP](https://github.com/HankyTeosn/qiliang-releases/releases/download/studio-b8/Qiliang-Studio-2.2.13-b8-Windows-x64.zip) | `起量大师自主版.exe` |
 
 ## 安装和更新
 
@@ -36,7 +36,7 @@
 
 ```text
 2198b543fa0f59ae650ef24ca40249ddeffe994f592d1d2198e6d73df05e241a  Qiliang-Team-6.66-b8-Windows-x64.zip
-e024a43b6d80764b3a1de3cf385053b58487c7579af0ea9b81d4de8a065926ca  Qiliang-Studio-2.2.12-b7-Windows-x64.zip
+195528e87cbc0ca2a291d4ece43afe684edd25859f6be78588e77a5473481c9e  Qiliang-Studio-2.2.13-b8-Windows-x64.zip
 ```
 
 请仅操作你有权管理的账户和资产。反馈问题时请隐去卡密和个人信息。
